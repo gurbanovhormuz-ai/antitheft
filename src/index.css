@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-surface: #131313;
+  --color-brand-surface-dim: #131313;
+  --color-brand-surface-bright: #393939;
+  --color-brand-lowest: #0e0e0e;
+  --color-brand-low: #1c1b1b;
+  --color-brand-container: #201f1f;
+  --color-brand-high: #2a2a2a;
+  --color-brand-highest: #353534;
+  --color-brand-on-surface: #e5e2e1;
+  --color-brand-on-surface-variant: #bac9cc;
+  
+  --color-brand-primary: #c3f5ff;
+  --color-brand-primary-container: #00e5ff;
+  --color-brand-on-primary: #00363d;
+  --color-brand-on-primary-container: #00626e;
+  
+  --color-brand-secondary: #bbc9d0;
+  --color-brand-on-secondary: #253238;
+  --color-brand-secondary-container: #3e4b51;
+  --color-brand-on-secondary-container: #adbbc2;
+  
+  --color-brand-tertiary: #ffe7e5;
+  --color-brand-on-tertiary: #68000c;
+  --color-brand-tertiary-container: #ffc1bd;
+  --color-brand-on-tertiary-container: #b01522;
+  
+  --color-brand-error: #ffb4ab;
+  --color-brand-error-container: #93000a;
+  
+  --color-brand-outline: #849396;
+  --color-brand-outline-variant: #3b494c;
+}
+
+/* Custom styles for professional terminal scan lines and background grids */
+.bg-grid-pattern {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+}
+
+.scanline {
+  position: relative;
+  overflow: hidden;
+}
+
+.scanline::after {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.04), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.04));
+  z-index: 2;
+  background-size: 100% 3px, 3px 100%;
+  pointer-events: none;
+}
+
+/* Hide scrollbar for clean dashboard containers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+

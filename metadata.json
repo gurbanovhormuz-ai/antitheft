@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Notebook Shield",
+  "description": "An interactive anti-theft protective suite featuring a host computer worker agent and a mobile phone controller app to track, lock, sound alarms, and take photos of stolen notebooks.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
